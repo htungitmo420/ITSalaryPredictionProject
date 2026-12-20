@@ -1,0 +1,53 @@
+# Data collection configuration for api.hh.ru
+# Reference: https://github.com/hhru/api
+
+api:
+  base_url: "https://api.hh.ru"
+  token_url: "https://api.hh.ru/token"
+  timeout_seconds: 20.0
+  # Set to false to bypass local Windows HTTP/VPN proxy for api.hh.ru (avoids TLS EOF drops)
+  use_system_proxy: false
+  # Polite delay between requests to avoid 429 / captcha throttling
+  min_request_interval_seconds: 0.30
+  max_retries: 6
+  backoff_base_seconds: 2.0
+
+collection:
+  # Area 113 = All Russia. Querying nationwide preserves the true regional
+  # distribution (Moscow, SPb, regions) for both labeled & unlabeled sets.
+  country_area_id: "113"
+
+  # Category "11" = "Информационные технологии" from GET /professional_roles
+  it_category_id: "11"
+
+  # Experience slices from GET /dictionaries
+  experiences:
+    - "noExperience"
+    - "between1And3"
+    - "between3And6"
+    - "moreThan6"
+
+  # How many recent days of vacancies to query
+  lookback_days: 30
+  per_page: 100
+  max_pages_per_query: 20  # hh.ru hard cap: 20 pages * 100 = 2,000 items
+
+  # Stratified round-robin batch size per (role, experience) slice per round.
+  # Ensures even partial runs (if stopped early) stay balanced across all roles & levels.
+  round_robin_batch: 15
+
+  # Target dataset sizes
+  target_labeled: 10000    # only_with_salary=true
+  target_unlabeled: 7500   # vacancies without disclosed salary (for selection-bias study)
+
+  # Fetch full /vacancies/{id} details (needed for full description & key_skills)
+  fetch_full_details: true
+
+cleaning:
+  # Russian NDFL rate for converting Gross -> Net salary
+  gross_to_net_multiplier: 0.87
+  # Reasonable monthly Net RUB bounds to filter obvious entry typos (e.g., 500 RUB or 50M RUB)
+  min_net_rub: 15000
+  max_net_rub: 1500000
+  # Keep vacancies with at least this many characters in cleaned description
+  min_description_chars: 50

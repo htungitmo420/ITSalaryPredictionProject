@@ -1,0 +1,356 @@
+{
+  "models_summary": [
+    {
+      "model": "CatBoost (Tabular + Text)",
+      "features": "Tabular + Text",
+      "mae_rub": 31719.0,
+      "mdape_pct": 20.16,
+      "r2": 0.5635
+    },
+    {
+      "model": "Ridge (Tabular + Text)",
+      "features": "Tabular + Text",
+      "mae_rub": 31848.0,
+      "mdape_pct": 20.34,
+      "r2": 0.5651
+    },
+    {
+      "model": "LightGBM (Tabular + Text)",
+      "features": "Tabular + Text",
+      "mae_rub": 32138.0,
+      "mdape_pct": 20.61,
+      "r2": 0.545
+    },
+    {
+      "model": "CatBoost (Tabular only)",
+      "features": "Tabular only",
+      "mae_rub": 34374.0,
+      "mdape_pct": 21.93,
+      "r2": 0.4976
+    },
+    {
+      "model": "Ridge (Tabular only)",
+      "features": "Tabular only",
+      "mae_rub": 35207.0,
+      "mdape_pct": 22.95,
+      "r2": 0.4866
+    },
+    {
+      "model": "Dummy Median",
+      "features": "Baseline",
+      "mae_rub": 54604.0,
+      "mdape_pct": 38.8,
+      "r2": -0.0763
+    }
+  ],
+  "salary_range_p10_p90": {
+    "coverage_pct": 71.8,
+    "median_width_rub": 78228.0,
+    "mean_width_rub": 87572.0
+  },
+  "permutation_importance_groups": [
+    {
+      "feature_group": "Job Description Text",
+      "mae_increase_rub": 8077.0,
+      "std_rub": 320.0
+    },
+    {
+      "feature_group": "Experience Level",
+      "mae_increase_rub": 7685.0,
+      "std_rub": 646.0
+    },
+    {
+      "feature_group": "Location / City",
+      "mae_increase_rub": 6153.0,
+      "std_rub": 422.0
+    },
+    {
+      "feature_group": "hh.ru Role Tag",
+      "mae_increase_rub": 1299.0,
+      "std_rub": 257.0
+    },
+    {
+      "feature_group": "Work Format & Employer",
+      "mae_increase_rub": 992.0,
+      "std_rub": 80.0
+    },
+    {
+      "feature_group": "Job Title",
+      "mae_increase_rub": 676.0,
+      "std_rub": 137.0
+    },
+    {
+      "feature_group": "Key Skills",
+      "mae_increase_rub": 115.0,
+      "std_rub": 49.0
+    }
+  ],
+  "ridge_keywords": {
+    "top_positive": [
+      {
+        "source": "desc_tfidf",
+        "term": "опыт",
+        "coef": 0.471
+      },
+      {
+        "source": "desc_tfidf",
+        "term": "опыт разработки",
+        "coef": 0.3247
+      },
+      {
+        "source": "desc_tfidf",
+        "term": "дмс",
+        "coef": 0.3177
+      },
+      {
+        "source": "title_tfidf",
+        "term": "ментор",
+        "coef": 0.3091
+      },
+      {
+        "source": "desc_tfidf",
+        "term": "бпла",
+        "coef": 0.3086
+      },
+      {
+        "source": "title_tfidf",
+        "term": "senior",
+        "coef": 0.2997
+      },
+      {
+        "source": "desc_tfidf",
+        "term": "релокация",
+        "coef": 0.2955
+      },
+      {
+        "source": "title_tfidf",
+        "term": "мебели",
+        "coef": 0.2922
+      },
+      {
+        "source": "desc_tfidf",
+        "term": "обеды",
+        "coef": 0.2838
+      },
+      {
+        "source": "title_tfidf",
+        "term": "дизайнер замерщик",
+        "coef": 0.2827
+      }
+    ],
+    "top_negative": [
+      {
+        "source": "title_tfidf",
+        "term": "стажер",
+        "coef": -0.6929
+      },
+      {
+        "source": "title_tfidf",
+        "term": "junior",
+        "coef": -0.3826
+      },
+      {
+        "source": "desc_tfidf",
+        "term": "учреждения",
+        "coef": -0.3613
+      },
+      {
+        "source": "desc_tfidf",
+        "term": "профессиональное образование",
+        "coef": -0.3152
+      },
+      {
+        "source": "desc_tfidf",
+        "term": "профессиональное",
+        "coef": -0.2993
+      },
+      {
+        "source": "skills",
+        "term": "системы видеонаблюдения",
+        "coef": -0.2779
+      },
+      {
+        "source": "desc_tfidf",
+        "term": "образовательных",
+        "coef": -0.2766
+      },
+      {
+        "source": "skills",
+        "term": "3d",
+        "coef": -0.2759
+      },
+      {
+        "source": "skills",
+        "term": "телефонные переговоры",
+        "coef": -0.2758
+      },
+      {
+        "source": "title_tfidf",
+        "term": "backend разработчик",
+        "coef": -0.2728
+      }
+    ]
+  },
+  "top_20_skills": [
+    {
+      "skill": "PostgreSQL",
+      "n_disclosed": 238,
+      "undisclosed_pct": 38.0,
+      "median_net_rub": 174000.0,
+      "p25_net_rub": 120000.0,
+      "p75_net_rub": 240000.0
+    },
+    {
+      "skill": "Python",
+      "n_disclosed": 261,
+      "undisclosed_pct": 45.3,
+      "median_net_rub": 170000.0,
+      "p25_net_rub": 100000.0,
+      "p75_net_rub": 234900.0
+    },
+    {
+      "skill": "SQL",
+      "n_disclosed": 392,
+      "undisclosed_pct": 42.0,
+      "median_net_rub": 140688.0,
+      "p25_net_rub": 90000.0,
+      "p75_net_rub": 208800.0
+    },
+    {
+      "skill": "1С программирование",
+      "n_disclosed": 289,
+      "undisclosed_pct": 24.9,
+      "median_net_rub": 140000.0,
+      "p25_net_rub": 100000.0,
+      "p75_net_rub": 200000.0
+    },
+    {
+      "skill": "1С: Предприятие 8",
+      "n_disclosed": 277,
+      "undisclosed_pct": 20.6,
+      "median_net_rub": 130500.0,
+      "p25_net_rub": 90000.0,
+      "p75_net_rub": 200000.0
+    },
+    {
+      "skill": "Организаторские навыки",
+      "n_disclosed": 447,
+      "undisclosed_pct": 16.3,
+      "median_net_rub": 125000.0,
+      "p25_net_rub": 85000.0,
+      "p75_net_rub": 174000.0
+    },
+    {
+      "skill": "Linux",
+      "n_disclosed": 444,
+      "undisclosed_pct": 36.8,
+      "median_net_rub": 120000.0,
+      "p25_net_rub": 85000.0,
+      "p75_net_rub": 186156.0
+    },
+    {
+      "skill": "Аналитическое мышление",
+      "n_disclosed": 474,
+      "undisclosed_pct": 25.7,
+      "median_net_rub": 116225.0,
+      "p25_net_rub": 75390.0,
+      "p75_net_rub": 154530.0
+    },
+    {
+      "skill": "Деловая коммуникация",
+      "n_disclosed": 508,
+      "undisclosed_pct": 20.1,
+      "median_net_rub": 105000.0,
+      "p25_net_rub": 70000.0,
+      "p75_net_rub": 150000.0
+    },
+    {
+      "skill": "Информационная безопасность",
+      "n_disclosed": 254,
+      "undisclosed_pct": 34.2,
+      "median_net_rub": 100000.0,
+      "p25_net_rub": 69600.0,
+      "p75_net_rub": 150000.0
+    },
+    {
+      "skill": "Деловая переписка",
+      "n_disclosed": 428,
+      "undisclosed_pct": 8.5,
+      "median_net_rub": 87750.0,
+      "p25_net_rub": 60022.0,
+      "p75_net_rub": 130500.0
+    },
+    {
+      "skill": "Работа с большим объемом информации",
+      "n_disclosed": 539,
+      "undisclosed_pct": 17.1,
+      "median_net_rub": 87000.0,
+      "p25_net_rub": 60900.0,
+      "p75_net_rub": 130500.0
+    },
+    {
+      "skill": "Администрирование сетевого оборудования",
+      "n_disclosed": 388,
+      "undisclosed_pct": 11.8,
+      "median_net_rub": 87000.0,
+      "p25_net_rub": 62469.0,
+      "p75_net_rub": 120000.0
+    },
+    {
+      "skill": "Информационные технологии",
+      "n_disclosed": 377,
+      "undisclosed_pct": 13.5,
+      "median_net_rub": 85000.0,
+      "p25_net_rub": 60030.0,
+      "p75_net_rub": 130000.0
+    },
+    {
+      "skill": "Деловое общение",
+      "n_disclosed": 486,
+      "undisclosed_pct": 8.5,
+      "median_net_rub": 80000.0,
+      "p25_net_rub": 60000.0,
+      "p75_net_rub": 122325.0
+    },
+    {
+      "skill": "Настройка сетевых подключений",
+      "n_disclosed": 437,
+      "undisclosed_pct": 9.5,
+      "median_net_rub": 80000.0,
+      "p25_net_rub": 59595.0,
+      "p75_net_rub": 100000.0
+    },
+    {
+      "skill": "Adobe Photoshop",
+      "n_disclosed": 335,
+      "undisclosed_pct": 11.4,
+      "median_net_rub": 80000.0,
+      "p25_net_rub": 60000.0,
+      "p75_net_rub": 115000.0
+    },
+    {
+      "skill": "Настройка ПО",
+      "n_disclosed": 399,
+      "undisclosed_pct": 9.9,
+      "median_net_rub": 78300.0,
+      "p25_net_rub": 60000.0,
+      "p75_net_rub": 100000.0
+    },
+    {
+      "skill": "Настройка ПК",
+      "n_disclosed": 511,
+      "undisclosed_pct": 8.1,
+      "median_net_rub": 77000.0,
+      "p25_net_rub": 56550.0,
+      "p75_net_rub": 100000.0
+    },
+    {
+      "skill": "Техническая поддержка",
+      "n_disclosed": 515,
+      "undisclosed_pct": 11.1,
+      "median_net_rub": 72332.0,
+      "p25_net_rub": 53000.0,
+      "p75_net_rub": 100000.0
+    }
+  ]
+}

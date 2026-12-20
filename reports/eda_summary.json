@@ -1,0 +1,127 @@
+{
+  "n_labeled": 9089,
+  "n_unlabeled": 3725,
+  "n_unique_employers_labeled": 5935,
+  "salary_leaked_in_text_pct": 19.49,
+  "salary_net_rub_summary": {
+    "count": 9089.0,
+    "mean": 125212.3,
+    "std": 77652.3,
+    "min": 15000.0,
+    "10%": 52200.0,
+    "25%": 70000.0,
+    "50%": 104400.0,
+    "75%": 154500.0,
+    "90%": 225000.0,
+    "95%": 270000.0,
+    "max": 1000000.0
+  },
+  "salary_skew_raw": 2.11,
+  "salary_skew_log1p": 0.102,
+  "statistical_tests": {
+    "moscow_vs_spb": {
+      "test": "Mann-Whitney U (two-sided)",
+      "moscow": {
+        "n": 3053,
+        "median_rub": 150000.0
+      },
+      "spb": {
+        "n": 929,
+        "median_rub": 110000.0
+      },
+      "median_diff_rub": 40000.0,
+      "statistic": 1882703.5,
+      "p_value": 8.068959168515964e-52
+    },
+    "capitals_vs_regions": {
+      "test": "Mann-Whitney U (two-sided)",
+      "moscow_spb": {
+        "n": 3982,
+        "median_rub": 141353.2
+      },
+      "regions": {
+        "n": 5107,
+        "median_rub": 83100.0
+      },
+      "median_diff_rub": 58253.2,
+      "statistic": 15363844.0,
+      "p_value": 0.0
+    },
+    "remote_vs_onsite_only": {
+      "test": "Mann-Whitney U (two-sided)",
+      "remote": {
+        "n": 1505,
+        "median_rub": 130500.0
+      },
+      "onsite_only": {
+        "n": 6521,
+        "median_rub": 100000.0
+      },
+      "median_diff_rub": 30500.0,
+      "statistic": 5884082.0,
+      "p_value": 1.7022796425834094e-33
+    },
+    "accredited_it_vs_other": {
+      "test": "Mann-Whitney U (two-sided)",
+      "accredited_it": {
+        "n": 1051,
+        "median_rub": 125000.0
+      },
+      "non_accredited": {
+        "n": 8038,
+        "median_rub": 100000.0
+      },
+      "median_diff_rub": 25000.0,
+      "statistic": 4766590.0,
+      "p_value": 1.1659289117222564e-11
+    },
+    "bound_from_only_vs_to_only": {
+      "test": "Mann-Whitney U (two-sided)",
+      "from_only": {
+        "n": 3853,
+        "median_rub": 100000.0
+      },
+      "to_only": {
+        "n": 1013,
+        "median_rub": 130500.0
+      },
+      "median_diff_rub": -30500.0,
+      "statistic": 1470558.5,
+      "p_value": 1.1295674225062654e-33
+    },
+    "selection_bias_chi2_experience_id": {
+      "test": "Chi-square test of independence",
+      "chi2": 989.68,
+      "dof": 3,
+      "p_value": 3.1179931624028243e-214
+    },
+    "selection_bias_chi2_employer_accredited_it": {
+      "test": "Chi-square test of independence",
+      "chi2": 530.33,
+      "dof": 2,
+      "p_value": 6.909610720574648e-116
+    },
+    "selection_bias_chi2_is_remote": {
+      "test": "Chi-square test of independence",
+      "chi2": 77.97,
+      "dof": 1,
+      "p_value": 1.0448141556464764e-18
+    },
+    "selection_bias_chi2_is_hybrid": {
+      "test": "Chi-square test of independence",
+      "chi2": 755.2,
+      "dof": 1,
+      "p_value": 2.97103349564839e-166
+    },
+    "selection_bias_desc_len": {
+      "test": "Mann-Whitney U (two-sided)",
+      "disclosed_median_chars": 1888,
+      "undisclosed_median_chars": 2314,
+      "p_value": 4.973909010886357e-118
+    }
+  },
+  "pca_tsne": {
+    "sample_size": 2500,
+    "svd_50_explained_variance_ratio": 0.1721
+  }
+}

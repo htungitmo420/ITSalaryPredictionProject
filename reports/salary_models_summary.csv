@@ -1,0 +1,7 @@
+model,features,mae_rub,mdape_pct,r2
+CatBoost (Tabular + Text),Tabular + Text,31719.0,20.16,0.5635
+Ridge (Tabular + Text),Tabular + Text,31848.0,20.34,0.5651
+LightGBM (Tabular + Text),Tabular + Text,32138.0,20.61,0.545
+CatBoost (Tabular only),Tabular only,34374.0,21.93,0.4976
+Ridge (Tabular only),Tabular only,35207.0,22.95,0.4866
+Dummy Median,Baseline,54604.0,38.8,-0.0763

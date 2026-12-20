@@ -1,0 +1,36 @@
+# Environment & secrets (NEVER commit!)
+.env
+.env.*
+!.env.example
+.hh_token.json
+*_token.json
+*.token.json
+
+# Python & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+catboost_info/
+
+# Large local datasets (keep directory placeholders)
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

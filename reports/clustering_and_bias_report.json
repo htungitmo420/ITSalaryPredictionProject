@@ -1,0 +1,340 @@
+{
+  "n_combined": 12814,
+  "chosen_k": 16,
+  "spearman_pay_vs_undisclosed": {
+    "rho": 0.7661,
+    "p_value": 0.0005396718095909328
+  },
+  "k_sweep": [
+    {
+      "k": 6,
+      "inertia": 7587.22,
+      "silhouette_cosine": 0.1628,
+      "davies_bouldin": 2.8621
+    },
+    {
+      "k": 8,
+      "inertia": 7171.71,
+      "silhouette_cosine": 0.1762,
+      "davies_bouldin": 2.7158
+    },
+    {
+      "k": 10,
+      "inertia": 6885.26,
+      "silhouette_cosine": 0.1787,
+      "davies_bouldin": 2.7658
+    },
+    {
+      "k": 12,
+      "inertia": 6653.54,
+      "silhouette_cosine": 0.1818,
+      "davies_bouldin": 2.5884
+    },
+    {
+      "k": 14,
+      "inertia": 6483.77,
+      "silhouette_cosine": 0.1866,
+      "davies_bouldin": 2.5609
+    },
+    {
+      "k": 16,
+      "inertia": 6289.23,
+      "silhouette_cosine": 0.1843,
+      "davies_bouldin": 2.5126
+    },
+    {
+      "k": 18,
+      "inertia": 6145.59,
+      "silhouette_cosine": 0.1838,
+      "davies_bouldin": 2.4428
+    },
+    {
+      "k": 20,
+      "inertia": 5975.94,
+      "silhouette_cosine": 0.1928,
+      "davies_bouldin": 2.3923
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 15,
+      "n_total": 628,
+      "n_labeled": 367,
+      "undisclosed_pct": 41.6,
+      "median_net_rub": 180000.0,
+      "top_hh_role": "Программист, разработчик",
+      "top_terms": "разработчик, api, разработки, backend, git, postgresql, docker, rest"
+    },
+    {
+      "cluster_id": 2,
+      "n_total": 823,
+      "n_labeled": 341,
+      "undisclosed_pct": 58.6,
+      "median_net_rub": 165300.0,
+      "top_hh_role": "Тестировщик",
+      "top_terms": "тестирования, ci, python, cd, ci cd, для, инженер, devops"
+    },
+    {
+      "cluster_id": 11,
+      "n_total": 776,
+      "n_labeled": 423,
+      "undisclosed_pct": 45.5,
+      "median_net_rub": 160950.0,
+      "top_hh_role": "Аналитик",
+      "top_terms": "аналитик, бизнес, процессов, 1с, бизнес процессов, требований, bpmn, erp"
+    },
+    {
+      "cluster_id": 3,
+      "n_total": 909,
+      "n_labeled": 617,
+      "undisclosed_pct": 32.1,
+      "median_net_rub": 150000.0,
+      "top_hh_role": "Руководитель проектов",
+      "top_terms": "проектов, проекта, руководитель, контроль, работ, проектами, управление, руководитель проектов"
+    },
+    {
+      "cluster_id": 10,
+      "n_total": 867,
+      "n_labeled": 638,
+      "undisclosed_pct": 26.4,
+      "median_net_rub": 150000.0,
+      "top_hh_role": "Программист, разработчик",
+      "top_terms": "1с, программист, программист 1с, erp, конфигураций, 1с предприятие, предприятие, зуп"
+    },
+    {
+      "cluster_id": 5,
+      "n_total": 1192,
+      "n_labeled": 717,
+      "undisclosed_pct": 39.8,
+      "median_net_rub": 125000.0,
+      "top_hh_role": "Руководитель проектов",
+      "top_terms": "мы, что, не, для, или, который, как, вы"
+    },
+    {
+      "cluster_id": 9,
+      "n_total": 562,
+      "n_labeled": 430,
+      "undisclosed_pct": 23.5,
+      "median_net_rub": 120000.0,
+      "top_hh_role": "Программист, разработчик",
+      "top_terms": "программист, инженер программист, инженер, разработка, знание, для, разработки, систем"
+    },
+    {
+      "cluster_id": 0,
+      "n_total": 874,
+      "n_labeled": 745,
+      "undisclosed_pct": 14.8,
+      "median_net_rub": 115000.0,
+      "top_hh_role": "Менеджер продукта",
+      "top_terms": "менеджер, продаж, менеджер по, мебели, продажи, клиентов, мы, продажам"
+    },
+    {
+      "cluster_id": 13,
+      "n_total": 589,
+      "n_labeled": 297,
+      "undisclosed_pct": 49.6,
+      "median_net_rub": 115000.0,
+      "top_hh_role": "BI-аналитик, аналитик данных",
+      "top_terms": "аналитик, данных, bi, excel, анализ, power, sql, для"
+    },
+    {
+      "cluster_id": 12,
+      "n_total": 890,
+      "n_labeled": 594,
+      "undisclosed_pct": 33.3,
+      "median_net_rub": 115000.0,
+      "top_hh_role": "Системный администратор",
+      "top_terms": "администрирование, администратор, windows, linux, серверов, системный администратор, server, инфраструктуры"
+    },
+    {
+      "cluster_id": 7,
+      "n_total": 711,
+      "n_labeled": 472,
+      "undisclosed_pct": 33.6,
+      "median_net_rub": 95700.0,
+      "top_hh_role": "Специалист по информационной безопасности",
+      "top_terms": "информационной, информационной безопасности, безопасности, защиты, защиты информации, информации, иб, по информационной"
+    },
+    {
+      "cluster_id": 4,
+      "n_total": 1161,
+      "n_labeled": 939,
+      "undisclosed_pct": 19.1,
+      "median_net_rub": 90000.0,
+      "top_hh_role": "Технический директор (CTO)",
+      "top_terms": "специалист, образование, 00, высшее, контроль, отдела, обязанности, оборудования"
+    },
+    {
+      "cluster_id": 8,
+      "n_total": 710,
+      "n_labeled": 610,
+      "undisclosed_pct": 14.1,
+      "median_net_rub": 80000.0,
+      "top_hh_role": "Дизайнер, художник",
+      "top_terms": "дизайнер, adobe, дизайн, photoshop, графический, adobe photoshop, illustrator, портфолио"
+    },
+    {
+      "cluster_id": 6,
+      "n_total": 978,
+      "n_labeled": 898,
+      "undisclosed_pct": 8.2,
+      "median_net_rub": 75000.0,
+      "top_hh_role": "Системный администратор",
+      "top_terms": "настройка, системный администратор, администратор, оборудования, системный, пк, установка, обслуживание"
+    },
+    {
+      "cluster_id": 1,
+      "n_total": 941,
+      "n_labeled": 799,
+      "undisclosed_pct": 15.1,
+      "median_net_rub": 65250.0,
+      "top_hh_role": "Специалист технической поддержки",
+      "top_terms": "поддержки, технической поддержки, специалист, технической, специалист технической, мы, клиентов, 00"
+    },
+    {
+      "cluster_id": 14,
+      "n_total": 203,
+      "n_labeled": 202,
+      "undisclosed_pct": 0.5,
+      "median_net_rub": 60000.0,
+      "top_hh_role": "Дизайнер, художник",
+      "top_terms": "флорист, букетов, цветов, композиций, цветами, флорист флорист, флориста, букеты"
+    }
+  ],
+  "role34_designer_split": [
+    {
+      "cluster_id": 8,
+      "n": 691,
+      "median_rub": 80000.0,
+      "top_terms": "дизайнер, adobe, дизайн, photoshop, графический, adobe photoshop, illustrator, портфолио"
+    },
+    {
+      "cluster_id": 0,
+      "n": 257,
+      "median_rub": 110000.0,
+      "top_terms": "менеджер, продаж, менеджер по, мебели, продажи, клиентов, мы, продажам"
+    },
+    {
+      "cluster_id": 14,
+      "n": 198,
+      "median_rub": 60000.0,
+      "top_terms": "флорист, букетов, цветов, композиций, цветами, флорист флорист, флориста, букеты"
+    },
+    {
+      "cluster_id": 5,
+      "n": 93,
+      "median_rub": 90000.0,
+      "top_terms": "мы, что, не, для, или, который, как, вы"
+    }
+  ],
+  "role96_developer_split": [
+    {
+      "cluster_id": 10,
+      "n": 601,
+      "median_rub": 150000.0,
+      "top_terms": "1с, программист, программист 1с, erp, конфигураций, 1с предприятие, предприятие, зуп"
+    },
+    {
+      "cluster_id": 15,
+      "n": 552,
+      "median_rub": 180000.0,
+      "top_terms": "разработчик, api, разработки, backend, git, postgresql, docker, rest"
+    },
+    {
+      "cluster_id": 9,
+      "n": 428,
+      "median_rub": 130000.0,
+      "top_terms": "программист, инженер программист, инженер, разработка, знание, для, разработки, систем"
+    },
+    {
+      "cluster_id": 5,
+      "n": 103,
+      "median_rub": 108750.0,
+      "top_terms": "мы, что, не, для, или, который, как, вы"
+    },
+    {
+      "cluster_id": 2,
+      "n": 98,
+      "median_rub": 179687.5,
+      "top_terms": "тестирования, ci, python, cd, ci cd, для, инженер, devops"
+    }
+  ],
+  "selection_bias_tabular_auc": 0.7884,
+  "selection_bias_tab_text_auc": 0.838,
+  "top_undisclosed_drivers": [
+    {
+      "term": "дмс",
+      "odds_ratio": 51.93
+    },
+    {
+      "term": "страхование",
+      "odds_ratio": 9.2
+    },
+    {
+      "term": "уровень",
+      "odds_ratio": 7.91
+    },
+    {
+      "term": "развития",
+      "odds_ratio": 7.16
+    },
+    {
+      "term": "ит",
+      "odds_ratio": 7.07
+    },
+    {
+      "term": "обсуждается",
+      "odds_ratio": 6.83
+    },
+    {
+      "term": "стоматологией",
+      "odds_ratio": 5.94
+    },
+    {
+      "term": "бц",
+      "odds_ratio": 5.92
+    },
+    {
+      "term": "банка",
+      "odds_ratio": 5.32
+    },
+    {
+      "term": "кандидатом",
+      "odds_ratio": 5.27
+    }
+  ],
+  "unlabeled_salary_shift": {
+    "disclosed_oof_median_rub": 103203.0,
+    "undisclosed_pred_median_rub": 171584.0,
+    "median_gap_rub": 68380.0,
+    "undisclosed_median_p10_rub": 110620.0,
+    "undisclosed_median_p90_rub": 215946.0,
+    "mannwhitney_p_value": 0.0
+  },
+  "unlabeled_salary_shift_by_exp": [
+    {
+      "experience_id": "noExperience",
+      "disclosed_median_rub": 57981.0,
+      "undisclosed_median_rub": 71961.0,
+      "gap_rub": 13980.0
+    },
+    {
+      "experience_id": "between1And3",
+      "disclosed_median_rub": 90509.0,
+      "undisclosed_median_rub": 121563.0,
+      "gap_rub": 31054.0
+    },
+    {
+      "experience_id": "between3And6",
+      "disclosed_median_rub": 158757.0,
+      "undisclosed_median_rub": 198116.0,
+      "gap_rub": 39359.0
+    },
+    {
+      "experience_id": "moreThan6",
+      "disclosed_median_rub": 218502.0,
+      "undisclosed_median_rub": 253371.0,
+      "gap_rub": 34869.0
+    }
+  ]
+}
